@@ -1,0 +1,43 @@
+/* Обнулення відступів і рамок */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+/* Забираємо стандартні стилі списків */
+ul,
+ol {
+    list-style: none;
+}
+/* Забираємо підкреслення у посилань */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+/* Робимо зображення адаптивними */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/* Наслідування шрифтів для форм */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+/* Кнопки без стандартного фону */
+button {
+    background: none;
+    cursor: pointer;
+}
+/* Базові налаштування для body */
+html,
+body {
+    height: 100%;
+    line-height: 1;
+}

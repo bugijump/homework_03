@@ -1,0 +1,29 @@
+/* @import url("reset.css"); */
+
+h1 {
+	color: red;
+}
+
+.nav * {
+	color: rgb(38, 177, 211);
+}
+
+.item>.nav-link.final {
+	color: green;
+}
+
+.section>h2 {
+	color: orangered;
+}
+
+.pic+p+p {
+	color: hsla(191, 35%, 51%, 0.85);
+}
+
+.link1 {
+	color: blueviolet;
+}
+
+.pic+p {
+	color: rgb(94, 86, 71);
+}
